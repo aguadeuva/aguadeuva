@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jhon%20Gerlin%20Perea%20Puelles&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%26%20Founder%20%40%20Syntrax%20Lab%20%C2%B7%20Backend%20%C2%B7%20SaaS%20%C2%B7%20IT%20Support&descAlignY=58&descSize=15" alt="Jhon Gerlin Perea Puelles"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jhon%20Gerlin%20Perea%20Puelles&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Founder%20%40%20Syntrax%20Lab%20%C2%B7%20Backend%20%C2%B7%20SaaS%20%C2%B7%20IT%20Support&descAlignY=58&descSize=15" alt="Jhon Gerlin Perea Puelles"/>
 </p>
 
 <p align="center">
