@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jhon%20Gerlin%20Perea%20Puelles&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Founder%20%40%20Syntrax%20Lab%20%C2%B7%20Backend%20%C2%B7%20SaaS%20%C2%B7%20IT%20Support&descAlignY=58&descSize=15" alt="Jhon Gerlin Perea Puelles"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141310,60:1f2416,100:3a4a12&height=190&section=header&text=Jhon%20Gerlin%20Perea%20Puelles&fontSize=40&fontColor=F0EEE6&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Founder%20%40%20Syntrax%20Lab%20%C2%B7%20Backend%20%C2%B7%20SaaS%20%C2%B7%20IT%20Support&descAlignY=58&descSize=15" alt="Jhon Gerlin Perea Puelles"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C9BF0&center=true&vCenter=true&width=650&lines=Backend+Developer+%7C+Java+%C2%B7+Spring+Boot+%C2%B7+Node.js+%C2%B7+Python;Creador+de+Wayra+Go+%F0%9F%9B%B5+movilidad+para+mototaxis;SaaS+%C2%B7+APIs+REST+%C2%B7+PostgreSQL;Soporte+TI+%2F+Mesa+de+Ayuda+%C2%B7+Hardware+%C2%B7+IoT;Disponible+para+trabajo+remoto+%F0%9F%8C%8E" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C4DC4A&center=true&vCenter=true&width=650&lines=Backend+Developer+%7C+Java+%C2%B7+Spring+Boot+%C2%B7+Node.js+%C2%B7+Python;Creador+de+Wayra+Go+%F0%9F%9B%B5+movilidad+para+mototaxis;SaaS+%C2%B7+APIs+REST+%C2%B7+PostgreSQL;Soporte+TI+%2F+Mesa+de+Ayuda+%C2%B7+Hardware+%C2%B7+IoT;Disponible+para+trabajo+remoto+%F0%9F%8C%8E" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20work-Remote-2ea44f?style=for-the-badge&logo=handshake&logoColor=white"/>
-  <a href="mailto:puellesger@gmail.com"><img src="https://img.shields.io/badge/Email-puellesger%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Open%20to%20work-Remote-C4DC4A?labelColor=141310&style=for-the-badge&logo=handshake&logoColor=C4DC4A"/>
+  <a href="mailto:puellesger@gmail.com"><img src="https://img.shields.io/badge/Email-puellesger%40gmail.com-E8642C?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/📍%20Moyobamba%2C%20Perú-UTC--5-555555?style=for-the-badge"/>
 </p>
 
@@ -33,11 +33,15 @@ Me especializo en **backend con Java (Spring Boot), Node.js y Python**, diseño 
 
 ## 🏢 Experiencia
 
+<img src="assets/app-icon--dark.png" width="72" align="left" alt="Syntrax Lab"/>
+
 **Fundador & Desarrollador de Software** · *Syntrax Lab S.A.C.* · Ene 2024 – Actualidad
 - Fundé un estudio de software enfocado en productos **SaaS** y soluciones a medida para **pymes**.
 - Lidero el ciclo completo de producto: idea, validación, arquitectura, desarrollo y despliegue.
 - Backend con **Java (Spring Boot), Node.js y Python**; diseño de APIs REST e integración con **PostgreSQL**.
 - Optimización de consultas SQL y mantenimiento evolutivo de aplicaciones en producción.
+
+<br clear="left"/>
 
 ---
 
@@ -116,5 +120,5 @@ Me especializo en **backend con Java (Spring Boot), Node.js y Python**, diseño 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a4a12,40:1f2416,100:141310&height=100&section=footer"/>
 </p>
